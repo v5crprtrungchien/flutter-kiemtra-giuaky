@@ -1,0 +1,58 @@
+# ===== System / Misc =====
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.history
+.svn/
+.atom/
+.build/
+.buildlog/
+.swiftpm/
+migrate_working_dir/
+
+# ===== IntelliJ / Android Studio =====
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code (nếu dùng)
+.vscode/
+
+# ===== Flutter / Dart =====
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+
+# API docs
+**/doc/api/
+
+# ===== Flutter iOS =====
+**/ios/Flutter/.last_build_id
+
+# ===== Android =====
+.gradle/
+local.properties
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Generated APK / AAB
+*.apk
+*.aab
+
+# ===== Symbol / Obfuscation =====
+app.*.symbols
+app.*.map.json
+
+# ===== Temporary =====
+*.tmp
+*.temp
